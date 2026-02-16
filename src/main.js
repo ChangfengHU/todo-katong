@@ -11,7 +11,7 @@ app.innerHTML = `
   <main class="app-shell">
     <header class="hero card">
       <p class="chip">Cartoon Mode</p>
-      <h1>Code Quest Tasks</h1>
+      <h1 class="hero-title">Code Quest Tasks</h1>
       <p>Track coding todos with fun visual cards.</p>
     </header>
 
