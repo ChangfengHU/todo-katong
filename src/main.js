@@ -12,7 +12,7 @@ app.innerHTML = `
     <header class="hero card">
       <p class="chip">Cartoon Mode</p>
       <h1 class="hero-title">Code Quest Tasks SLOT 最新冲突测试</h1>
-      <p>1234</p>
+      <p>提醒你做事情</p>
     </header>
 
     <section class="composer card" aria-label="Create task">
