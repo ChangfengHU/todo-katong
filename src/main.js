@@ -11,8 +11,8 @@ app.innerHTML = `
   <main class="app-shell">
     <header class="hero card">
       <p class="chip">Cartoon Mode</p>
-      <h1 class="hero-title">我的待办</h1>
-      <p>1234</p>
+      <h1 class="hero-title">待办事项</h1>
+      <p>5678</p>
     </header>
 
     <section class="composer card" aria-label="Create task">
