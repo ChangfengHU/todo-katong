@@ -11,8 +11,8 @@ app.innerHTML = `
   <main class="app-shell">
     <header class="hero card">
       <p class="chip">Cartoon Mode</p>
-      <h1 class="hero-title">待办事项</h1>
-      <p>登记你的待办</p>
+      <h1 class="hero-title">待办app列表</h1>
+      <p>请登记你的待办事项</p>
     </header>
 
     <section class="composer card" aria-label="Create task">
@@ -34,14 +34,14 @@ app.innerHTML = `
           <option value="high">High</option>
         </select>
 
-        <button type="submit" class="btn-primary">Add Task</button>
+        <button type="submit" class="btn-primary">添加任务</button>
       </form>
     </section>
 
     <section class="filters card" aria-label="Task filter">
       <div class="filter-group" role="tablist" aria-label="Task status filter">
-        <button type="button" class="filter-btn is-active" data-filter="all">All</button>
-        <button type="button" class="filter-btn" data-filter="open">Open</button>
+        <button type="button" class="filter-btn is-active" data-filter="all">所有</button>
+        <button type="button" class="filter-btn" data-filter="open">待办</button>
         <button type="button" class="filter-btn" data-filter="done">Done</button>
       </div>
       <div class="stats" id="stats" aria-live="polite"></div>
