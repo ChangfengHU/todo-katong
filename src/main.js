@@ -11,7 +11,7 @@ app.innerHTML = `
   <main class="app-shell">
     <header class="hero card">
       <p class="chip">Cartoon Mode</p>
-      <h1 class="hero-title">待办事项</h1>
+      <h1 class="hero-title">待办汇总</h1>
       <p>5678</p>
     </header>
 
