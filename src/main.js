@@ -34,7 +34,7 @@ app.innerHTML = `
           <option value="high">High</option>
         </select>
 
-        <button type="submit" class="btn-primary">add task</button>
+        <button type="submit" class="btn-primary">新增任务</button>
       </form>
     </section>
 
