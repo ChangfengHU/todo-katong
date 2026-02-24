@@ -10,9 +10,9 @@ app.innerHTML = `
 
   <main class="app-shell">
     <header class="hero card">
-      <p class="chip">todo-list</p>
-      <h1 class="hero-title">todo-list</h1>
-      <p>record your todo-list</p>
+      <p class="chip">Cartoon Mode</p>
+      <h1 class="hero-title">待办事项</h1>
+      <p>add your todo</p>
     </header>
 
     <section class="composer card" aria-label="create task">
