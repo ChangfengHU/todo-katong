@@ -1,4 +1,4 @@
-const STORAGE_KEY = "cartoon-code-quest-tasks";
+const STORAGE_KEY = "todo-list-tasks";
 
 export function initTodoApp(root) {
   const taskForm = root.querySelector("#taskForm");
@@ -41,7 +41,7 @@ export function initTodoApp(root) {
   }
 
   function getFilteredTasks() {
-    if (activeFilter === "open") {
+    if (activeFilter === "todo") {
       return tasks.filter((task) => !task.done);
     }
     if (activeFilter === "done") {
@@ -53,7 +53,7 @@ export function initTodoApp(root) {
   function updateStats() {
     const doneCount = tasks.filter((task) => task.done).length;
     const openCount = tasks.length - doneCount;
-    stats.textContent = `${tasks.length} total | ${openCount} open | ${doneCount} done`;
+    stats.textContent = `${tasks.length} total | ${openCount} todo | ${doneCount} done`;
   }
 
   function render() {
@@ -96,7 +96,7 @@ export function initTodoApp(root) {
     doneToggle.setAttribute("aria-pressed", String(task.done));
     doneToggle.setAttribute(
       "aria-label",
-      task.done ? "Mark as open" : "Mark as done"
+      task.done ? "Mark as todo" : "Mark as done"
     );
 
     doneToggle.addEventListener("click", () => {

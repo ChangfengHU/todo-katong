@@ -10,52 +10,52 @@ app.innerHTML = `
 
   <main class="app-shell">
     <header class="hero card">
-      <p class="chip">Cartoon Mode</p>
-      <h1 class="hero-title">待办事项</h1>
-      <p>登记你的待办事项</p>
+      <p class="chip">todo-list</p>
+      <h1 class="hero-title">todo-list</h1>
+      <p>record your todo-list</p>
     </header>
 
-    <section class="composer card" aria-label="Create task">
+    <section class="composer card" aria-label="create task">
       <form id="taskForm" class="task-form">
-        <label class="sr-only" for="taskInput">Task</label>
+        <label class="sr-only" for="taskInput">task</label>
         <input
           id="taskInput"
           name="task"
           type="text"
           maxlength="100"
-          placeholder="e.g. Refactor auth middleware"
+          placeholder="please enter the task"
           required
         />
 
-        <label class="sr-only" for="prioritySelect">Priority</label>
-        <select id="prioritySelect" name="priority" aria-label="Priority">
+        <label class="sr-only" for="prioritySelect">priority</label>
+        <select id="prioritySelect" name="priority" aria-label="priority">
           <option value="low">Low</option>
           <option value="medium" selected>Medium</option>
           <option value="high">High</option>
         </select>
 
-        <button type="submit" class="btn-primary">添加任务</button>
+        <button type="submit" class="btn-primary">add task</button>
       </form>
     </section>
 
-    <section class="filters card" aria-label="Task filter">
-      <div class="filter-group" role="tablist" aria-label="Task status filter">
-        <button type="button" class="filter-btn is-active" data-filter="all">所有</button>
-        <button type="button" class="filter-btn" data-filter="open">待办</button>
-        <button type="button" class="filter-btn" data-filter="done">Done</button>
+    <section class="filters card" aria-label="task filter">
+      <div class="filter-group" role="tablist" aria-label="task status filter">
+        <button type="button" class="filter-btn is-active" data-filter="all">all</button>
+        <button type="button" class="filter-btn" data-filter="todo">todo</button>
+        <button type="button" class="filter-btn" data-filter="done">done</button>
       </div>
       <div class="stats" id="stats" aria-live="polite"></div>
     </section>
 
-    <section class="list card" aria-label="Task list">
+    <section class="list card" aria-label="task list">
       <ul id="taskList"></ul>
-      <p id="emptyState" class="empty-state">No tasks yet. Add your first coding quest.</p>
+      <p id="emptyState" class="empty-state">No tasks yet. Add your first task.</p>
     </section>
   </main>
 
   <template id="taskItemTemplate">
     <li class="task-item">
-      <button type="button" class="done-toggle" aria-label="Toggle complete"></button>
+      <button type="button" class="done-toggle" aria-label="Toggle todo"></button>
       <div class="task-content">
         <p class="task-title"></p>
         <div class="task-meta">
@@ -63,7 +63,7 @@ app.innerHTML = `
           <span class="task-time"></span>
         </div>
       </div>
-      <button type="button" class="delete-btn" aria-label="Delete task">Delete</button>
+      <button type="button" class="delete-btn" aria-label="delete task">delete</button>
     </li>
   </template>
 `;
